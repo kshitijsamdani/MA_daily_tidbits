@@ -1,45 +1,45 @@
 {
-  "date": "2026-11-28 08:19 UTC",
+  "date": "2026-11-29 07:51 UTC",
   "items": [
     {
-      "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-      "summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CThe%20narwhal%E2%80%99s%20legendary%20%E2%80%9Cunicorn%20horn%E2%80%9D%20holds%20a%20remarkable%20engineering%20secret",
+      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "image": "https://source.unsplash.com/1600x900/?Space%2CEarth%E2%80%99s%20tectonic%20engine%20may%20have%20switched%20on%202.5%20billion%20years%20ago",
+      "wiki_url": "",
+      "category": "Space"
+    },
+    {
+      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+      "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CYale%20scientists%20may%20have%20found%20a%20shortcut%20to%20the%20anti-aging%20benefits%20of%20eating%20less",
+      "wiki_url": "",
+      "category": "Biology"
+    },
+    {
+      "title": "Why damaged nerves struggle to heal may come down to a single protein",
+      "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CWhy%20damaged%20nerves%20struggle%20to%20heal%20may%20come%20down%20to%20a%20single%20protein",
       "wiki_url": "",
       "category": "AI"
     },
     {
-      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "summary": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CScientists%20turn%20one%20of%20the%20world%E2%80%99s%20hardest-to-recycle%20plastics%20into%20high-performance%20lubricating%20oil",
+      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+      "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "image": "https://source.unsplash.com/1600x900/?Environment%2CFacing%20extinction%2C%20the%20world%E2%80%99s%20largest%20sea%20turtle%20is%20making%20a%20surprising%20move",
+      "wiki_url": "",
+      "category": "Environment"
+    },
+    {
+      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+      "summary": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CBrain%20scans%20reveal%20that%20autistic%20brains%20are%20far%20more%20diverse%20than%20expected",
       "wiki_url": "",
       "category": "AI"
-    },
-    {
-      "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-      "summary": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental windows was linked to poorer academic performance and weaker working memory years later.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-      "image": "https://source.unsplash.com/1600x900/?Science%2CScientists%20identify%20two%20ages%20when%20children%20may%20be%20most%20vulnerable%20to%20screen%20time",
-      "wiki_url": "",
-      "category": "Science"
-    },
-    {
-      "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-      "summary": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises questions about how historical biases have shaped our understanding of extinct animals.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CThese%20bizarre%20prehistoric%20mammals%20may%20have%20been%20misunderstood%20for%20150%20years",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "This 345-million-year-old fossil had scientists fooled for decades",
-      "summary": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a primitive aquatic or amphibious creature rather than an early reptile. The discovery suggests that several adaptations associated with life on land actually evolved in animals still dependent on water.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-      "image": "https://source.unsplash.com/1600x900/?Science%2CThis%20345-million-year-old%20fossil%20had%20scientists%20fooled%20for%20decades",
-      "wiki_url": "",
-      "category": "Science"
     },
     {
       "title": "Dearest Gentle Reader,",
