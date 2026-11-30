@@ -1,6 +1,14 @@
 {
-  "date": "2026-11-29 07:51 UTC",
+  "date": "2026-11-30 08:53 UTC",
   "items": [
+    {
+      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+      "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CLSD%20and%20psilocybin%20leave%20surprisingly%20different%20marks%20on%20the%20brain",
+      "wiki_url": "",
+      "category": "AI"
+    },
     {
       "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
       "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
@@ -10,36 +18,28 @@
       "category": "Space"
     },
     {
-      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "image": "https://source.unsplash.com/1600x900/?Biology%2CYale%20scientists%20may%20have%20found%20a%20shortcut%20to%20the%20anti-aging%20benefits%20of%20eating%20less",
+      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+      "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CScientists%20discover%20something%20unexpected%20in%201%2C000-year-old%20melon%20seeds",
       "wiki_url": "",
       "category": "Biology"
     },
     {
-      "title": "Why damaged nerves struggle to heal may come down to a single protein",
-      "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CWhy%20damaged%20nerves%20struggle%20to%20heal%20may%20come%20down%20to%20a%20single%20protein",
+      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CScientists%20discover%20a%20microscopic%20%E2%80%9Cdragon%20ball%E2%80%9D%20inside%20a%20mysterious%20deep-sea%20creature",
       "wiki_url": "",
-      "category": "AI"
+      "category": "Biology"
     },
     {
-      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-      "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-      "image": "https://source.unsplash.com/1600x900/?Environment%2CFacing%20extinction%2C%20the%20world%E2%80%99s%20largest%20sea%20turtle%20is%20making%20a%20surprising%20move",
+      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CEarly%20humans%20collected%20strange%20stones%20500%2C000%20years%20ago.%20Scientists%20may%20know%20why",
       "wiki_url": "",
-      "category": "Environment"
-    },
-    {
-      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
-      "summary": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CBrain%20scans%20reveal%20that%20autistic%20brains%20are%20far%20more%20diverse%20than%20expected",
-      "wiki_url": "",
-      "category": "AI"
+      "category": "Biology"
     },
     {
       "title": "Dearest Gentle Reader,",
