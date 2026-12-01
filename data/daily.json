@@ -1,43 +1,43 @@
 {
-  "date": "2026-11-30 08:53 UTC",
+  "date": "2026-12-01 16:30 UTC",
   "items": [
     {
-      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-      "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CLSD%20and%20psilocybin%20leave%20surprisingly%20different%20marks%20on%20the%20brain",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CNew%20drug%20burns%20fat%20even%20on%20a%20diet%20packed%20with%20fat%20and%20sugar",
+      "wiki_url": "",
+      "category": "Biology"
+    },
+    {
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CA%20star%20exploded%20nearly%20850%20years%20ago%20but%20somehow%20survived",
       "wiki_url": "",
       "category": "AI"
     },
     {
-      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-      "image": "https://source.unsplash.com/1600x900/?Space%2CEarth%E2%80%99s%20tectonic%20engine%20may%20have%20switched%20on%202.5%20billion%20years%20ago",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+      "image": "https://source.unsplash.com/1600x900/?Science%2C600%20years%20of%20collective%20happiness%20research%20points%20to%20one%20surprisingly%20simple%20secret",
       "wiki_url": "",
-      "category": "Space"
+      "category": "Science"
     },
     {
-      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
-      "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
-      "image": "https://source.unsplash.com/1600x900/?Biology%2CScientists%20discover%20something%20unexpected%20in%201%2C000-year-old%20melon%20seeds",
-      "wiki_url": "",
-      "category": "Biology"
-    },
-    {
-      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-      "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-      "image": "https://source.unsplash.com/1600x900/?Biology%2CScientists%20discover%20a%20microscopic%20%E2%80%9Cdragon%20ball%E2%80%9D%20inside%20a%20mysterious%20deep-sea%20creature",
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CThis%20bullet-stopping%20metal%20foam%20could%20make%20cars%20dramatically%20safer",
       "wiki_url": "",
       "category": "Biology"
     },
     {
-      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-      "image": "https://source.unsplash.com/1600x900/?Biology%2CEarly%20humans%20collected%20strange%20stones%20500%2C000%20years%20ago.%20Scientists%20may%20know%20why",
+      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+      "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread of cracks, allowing it to deform rather than suddenly shatter.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CA%20forgotten%20World%20War%20II%20invention%20inspires%20%E2%80%9Csuper%20ice%E2%80%9D%20that%20rivals%20concrete%20in%20strength",
       "wiki_url": "",
       "category": "Biology"
     },
