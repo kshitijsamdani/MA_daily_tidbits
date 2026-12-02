@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-01 16:30 UTC",
+  "date": "2026-12-02 21:55 UTC",
   "items": [
+    {
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CScientists%20grow%20potatoes%20in%20simulated%20Moon%20soil%20with%20remarkable%20results",
+      "wiki_url": "",
+      "category": "AI"
+    },
     {
       "title": "New drug burns fat even on a diet packed with fat and sugar",
       "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
@@ -30,14 +38,6 @@
       "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
       "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
       "image": "https://source.unsplash.com/1600x900/?Biology%2CThis%20bullet-stopping%20metal%20foam%20could%20make%20cars%20dramatically%20safer",
-      "wiki_url": "",
-      "category": "Biology"
-    },
-    {
-      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
-      "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread of cracks, allowing it to deform rather than suddenly shatter.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-      "image": "https://source.unsplash.com/1600x900/?Biology%2CA%20forgotten%20World%20War%20II%20invention%20inspires%20%E2%80%9Csuper%20ice%E2%80%9D%20that%20rivals%20concrete%20in%20strength",
       "wiki_url": "",
       "category": "Biology"
     },
