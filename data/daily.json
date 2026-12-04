@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02 21:55 UTC",
+  "date": "2026-12-04 01:22 UTC",
   "items": [
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -18,6 +18,14 @@
       "category": "Biology"
     },
     {
+      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CAstronomers%20discover%20a%20triple-star%20system%20that%20should%20not%20exist%20just%2028%20light-years%20away",
+      "wiki_url": "",
+      "category": "AI"
+    },
+    {
       "title": "A star exploded nearly 850 years ago but somehow survived",
       "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
       "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
@@ -32,14 +40,6 @@
       "image": "https://source.unsplash.com/1600x900/?Science%2C600%20years%20of%20collective%20happiness%20research%20points%20to%20one%20surprisingly%20simple%20secret",
       "wiki_url": "",
       "category": "Science"
-    },
-    {
-      "title": "This bullet-stopping metal foam could make cars dramatically safer",
-      "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-      "image": "https://source.unsplash.com/1600x900/?Biology%2CThis%20bullet-stopping%20metal%20foam%20could%20make%20cars%20dramatically%20safer",
-      "wiki_url": "",
-      "category": "Biology"
     },
     {
       "title": "Dearest Gentle Reader,",
