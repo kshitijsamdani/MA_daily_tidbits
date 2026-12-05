@@ -1,6 +1,38 @@
 {
-  "date": "2026-12-04 01:22 UTC",
+  "date": "2026-12-05 08:17 UTC",
   "items": [
+    {
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CPopular%20joint%20pain%20supplement%20glucosamine%20linked%20to%20faster%20Alzheimer%E2%80%99s%20progression",
+      "wiki_url": "",
+      "category": "AI"
+    },
+    {
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CEagles%20hunting%20human-sized%20baboons%20could%20rewrite%20the%20story%20of%20our%20evolution",
+      "wiki_url": "",
+      "category": "Biology"
+    },
+    {
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+      "image": "https://source.unsplash.com/1600x900/?Science%2CScientists%20discover%20a%20hidden%20bone-building%20switch%20that%20could%20fight%20osteoporosis",
+      "wiki_url": "",
+      "category": "Science"
+    },
+    {
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "image": "https://source.unsplash.com/1600x900/?Science%2CScientists%20discover%20fish%20from%20the%201800s%20still%20swimming%20in%20an%20American%20river",
+      "wiki_url": "",
+      "category": "Science"
+    },
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
       "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
@@ -8,38 +40,6 @@
       "image": "https://source.unsplash.com/1600x900/?AI%2CScientists%20grow%20potatoes%20in%20simulated%20Moon%20soil%20with%20remarkable%20results",
       "wiki_url": "",
       "category": "AI"
-    },
-    {
-      "title": "New drug burns fat even on a diet packed with fat and sugar",
-      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-      "image": "https://source.unsplash.com/1600x900/?Biology%2CNew%20drug%20burns%20fat%20even%20on%20a%20diet%20packed%20with%20fat%20and%20sugar",
-      "wiki_url": "",
-      "category": "Biology"
-    },
-    {
-      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-      "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CAstronomers%20discover%20a%20triple-star%20system%20that%20should%20not%20exist%20just%2028%20light-years%20away",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "A star exploded nearly 850 years ago but somehow survived",
-      "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CA%20star%20exploded%20nearly%20850%20years%20ago%20but%20somehow%20survived",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-      "image": "https://source.unsplash.com/1600x900/?Science%2C600%20years%20of%20collective%20happiness%20research%20points%20to%20one%20surprisingly%20simple%20secret",
-      "wiki_url": "",
-      "category": "Science"
     },
     {
       "title": "Dearest Gentle Reader,",
