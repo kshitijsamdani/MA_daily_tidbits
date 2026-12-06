@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05 08:17 UTC",
+  "date": "2026-12-06 08:00 UTC",
   "items": [
     {
       "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
@@ -18,6 +18,14 @@
       "category": "Biology"
     },
     {
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CNearly%2010%2C000%20patients%20reveal%20what%20really%20works%20for%20knee%20arthritis%20pain",
+      "wiki_url": "",
+      "category": "AI"
+    },
+    {
       "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
       "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
@@ -26,18 +34,10 @@
       "category": "Science"
     },
     {
-      "title": "Scientists discover fish from the 1800s still swimming in an American river",
-      "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-      "image": "https://source.unsplash.com/1600x900/?Science%2CScientists%20discover%20fish%20from%20the%201800s%20still%20swimming%20in%20an%20American%20river",
-      "wiki_url": "",
-      "category": "Science"
-    },
-    {
-      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CScientists%20grow%20potatoes%20in%20simulated%20Moon%20soil%20with%20remarkable%20results",
+      "title": "An extinct human species survived where scientists thought it couldn’t",
+      "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CAn%20extinct%20human%20species%20survived%20where%20scientists%20thought%20it%20couldn%E2%80%99t",
       "wiki_url": "",
       "category": "AI"
     },
