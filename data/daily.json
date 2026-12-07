@@ -1,11 +1,19 @@
 {
-  "date": "2026-12-06 08:00 UTC",
+  "date": "2026-12-07 08:48 UTC",
   "items": [
     {
       "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
       "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
       "image": "https://source.unsplash.com/1600x900/?AI%2CPopular%20joint%20pain%20supplement%20glucosamine%20linked%20to%20faster%20Alzheimer%E2%80%99s%20progression",
+      "wiki_url": "",
+      "category": "AI"
+    },
+    {
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CNuclear%20fusion%20breakthrough%20could%20help%20unlock%20the%20power%20of%20the%20Sun%20on%20Earth",
       "wiki_url": "",
       "category": "AI"
     },
@@ -32,14 +40,6 @@
       "image": "https://source.unsplash.com/1600x900/?Science%2CScientists%20discover%20a%20hidden%20bone-building%20switch%20that%20could%20fight%20osteoporosis",
       "wiki_url": "",
       "category": "Science"
-    },
-    {
-      "title": "An extinct human species survived where scientists thought it couldn’t",
-      "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CAn%20extinct%20human%20species%20survived%20where%20scientists%20thought%20it%20couldn%E2%80%99t",
-      "wiki_url": "",
-      "category": "AI"
     },
     {
       "title": "Dearest Gentle Reader,",
