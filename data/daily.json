@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-07 08:48 UTC",
+  "date": "2026-12-08 11:10 UTC",
   "items": [
+    {
+      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+      "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CPopular%20sleep%20supplement%20linked%20to%20a%2090%25%20higher%20risk%20of%20heart%20failure",
+      "wiki_url": "",
+      "category": "AI"
+    },
     {
       "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
       "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
@@ -8,6 +16,14 @@
       "image": "https://source.unsplash.com/1600x900/?AI%2CPopular%20joint%20pain%20supplement%20glucosamine%20linked%20to%20faster%20Alzheimer%E2%80%99s%20progression",
       "wiki_url": "",
       "category": "AI"
+    },
+    {
+      "title": "Stretching diamonds unlocks a hidden quantum power",
+      "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+      "image": "https://source.unsplash.com/1600x900/?Physics%2CStretching%20diamonds%20unlocks%20a%20hidden%20quantum%20power",
+      "wiki_url": "",
+      "category": "Physics"
     },
     {
       "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
@@ -24,22 +40,6 @@
       "image": "https://source.unsplash.com/1600x900/?Biology%2CEagles%20hunting%20human-sized%20baboons%20could%20rewrite%20the%20story%20of%20our%20evolution",
       "wiki_url": "",
       "category": "Biology"
-    },
-    {
-      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-      "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CNearly%2010%2C000%20patients%20reveal%20what%20really%20works%20for%20knee%20arthritis%20pain",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-      "image": "https://source.unsplash.com/1600x900/?Science%2CScientists%20discover%20a%20hidden%20bone-building%20switch%20that%20could%20fight%20osteoporosis",
-      "wiki_url": "",
-      "category": "Science"
     },
     {
       "title": "Dearest Gentle Reader,",
