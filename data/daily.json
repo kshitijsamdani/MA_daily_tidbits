@@ -1,6 +1,30 @@
 {
-  "date": "2026-12-11 15:37 UTC",
+  "date": "2026-12-12 15:00 UTC",
   "items": [
+    {
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "image": "https://source.unsplash.com/1600x900/?Space%2CNASA%E2%80%99s%20Roman%20Space%20Telescope%20reveals%20the%20stunning%20aftermath%20of%20a%20galactic%20collision",
+      "wiki_url": "",
+      "category": "Space"
+    },
+    {
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CNASA%E2%80%99s%20Roman%20Telescope%20captures%202%20million%20stars%20in%20a%20breathtaking%20billion-pixel%20image",
+      "wiki_url": "",
+      "category": "AI"
+    },
+    {
+      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+      "summary": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CShark-mounted%20cameras%20reveal%20the%20secret%20lives%20of%20the%20world%E2%80%99s%20largest%20fish",
+      "wiki_url": "",
+      "category": "AI"
+    },
     {
       "title": "Earth may owe its existence to giant magnetic storms on dying stars",
       "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
@@ -10,36 +34,12 @@
       "category": "Space"
     },
     {
-      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-      "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may have created the debris that Earth encounters every December. Skywatchers need nothing more than dark skies, patience, and their own eyes.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-      "image": "https://source.unsplash.com/1600x900/?Space%2CThe%20year%E2%80%99s%20strongest%20meteor%20shower%20peaks%20this%20weekend%20with%20up%20to%2050%20shooting%20stars%20an%20hour",
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "image": "https://source.unsplash.com/1600x900/?Physics%2CA%20one-in-5%2C000%20higgs%20boson%20decay%20could%20reveal%20a%20fundamental%20secret%20of%20nature",
       "wiki_url": "",
-      "category": "Space"
-    },
-    {
-      "title": "Cannabis may be ruining your sleep without you even realizing it",
-      "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-      "image": "https://source.unsplash.com/1600x900/?Science%2CCannabis%20may%20be%20ruining%20your%20sleep%20without%20you%20even%20realizing%20it",
-      "wiki_url": "",
-      "category": "Science"
-    },
-    {
-      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-      "image": "https://source.unsplash.com/1600x900/?Space%2CNASA%E2%80%99s%20Jupiter-bound%20Europa%20Clipper%20spacecraft%20reveals%20a%20hidden%20side%20of%20Earth",
-      "wiki_url": "",
-      "category": "Space"
-    },
-    {
-      "title": "AI beats humans at creative writing but has one surprising weakness",
-      "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CAI%20beats%20humans%20at%20creative%20writing%20but%20has%20one%20surprising%20weakness",
-      "wiki_url": "",
-      "category": "AI"
+      "category": "Physics"
     },
     {
       "title": "Dearest Gentle Reader,",
