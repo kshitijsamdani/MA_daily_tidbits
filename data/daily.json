@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-13 13:45 UTC",
+  "date": "2026-12-14 14:46 UTC",
   "items": [
+    {
+      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CA%20planet%20up%20to%20twice%20Earth%E2%80%99s%20mass%20may%20be%20hiding%20beyond%20Neptune",
+      "wiki_url": "",
+      "category": "AI"
+    },
+    {
+      "title": "Diamonds aren’t forever at eight times the speed of sound",
+      "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "image": "https://source.unsplash.com/1600x900/?Science%2CDiamonds%20aren%E2%80%99t%20forever%20at%20eight%20times%20the%20speed%20of%20sound",
+      "wiki_url": "",
+      "category": "Science"
+    },
     {
       "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
       "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
@@ -10,36 +26,20 @@
       "category": "AI"
     },
     {
+      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+      "summary": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarce.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+      "image": "https://source.unsplash.com/1600x900/?Environment%2C45%2C000-year-old%20bones%20reveal%20we%20may%20have%20had%20ancient%20human%20diets%20all%20wrong",
+      "wiki_url": "",
+      "category": "Environment"
+    },
+    {
       "title": "Time itself may have a tiny flaw that no clock can escape",
       "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
       "image": "https://source.unsplash.com/1600x900/?AI%2CTime%20itself%20may%20have%20a%20tiny%20flaw%20that%20no%20clock%20can%20escape",
       "wiki_url": "",
       "category": "AI"
-    },
-    {
-      "title": "Creatine may help build muscle and strength even without exercise",
-      "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could help counter age-related muscle loss and support healthier weight loss.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CCreatine%20may%20help%20build%20muscle%20and%20strength%20even%20without%20exercise",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-      "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-      "image": "https://source.unsplash.com/1600x900/?Health%2CScientists%20crack%20nature%E2%80%99s%20secret%20recipe%20for%20a%20lifesaving%20cancer%20drug",
-      "wiki_url": "",
-      "category": "Health"
-    },
-    {
-      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-      "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-      "image": "https://source.unsplash.com/1600x900/?Biology%2CA%20forgotten%20part%20of%20the%20female%20body%20may%20hold%20clues%20to%20infertility%20and%20cancer",
-      "wiki_url": "",
-      "category": "Biology"
     },
     {
       "title": "Dearest Gentle Reader,",
