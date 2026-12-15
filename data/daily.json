@@ -1,6 +1,30 @@
 {
-  "date": "2026-12-14 14:46 UTC",
+  "date": "2026-12-15 19:46 UTC",
   "items": [
+    {
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "image": "https://source.unsplash.com/1600x900/?Science%2CA%20scorpion%20the%20size%20of%20a%20coffee%20table%20roamed%20Earth%20before%20trees%20existed",
+      "wiki_url": "",
+      "category": "Science"
+    },
+    {
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CChemistry%20textbooks%20may%20need%20rewriting%20after%20scientists%20challenge%20a%20century-old%20concept",
+      "wiki_url": "",
+      "category": "AI"
+    },
+    {
+      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CSimple%20amino%20acid%20supplement%20dramatically%20reduces%20Alzheimer%E2%80%99s%20damage%20in%20mice",
+      "wiki_url": "",
+      "category": "AI"
+    },
     {
       "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
       "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
@@ -16,30 +40,6 @@
       "image": "https://source.unsplash.com/1600x900/?Science%2CDiamonds%20aren%E2%80%99t%20forever%20at%20eight%20times%20the%20speed%20of%20sound",
       "wiki_url": "",
       "category": "Science"
-    },
-    {
-      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CFossilized%20vomit%20reveals%20the%20secret%20lives%20of%20Jurassic%20sea%20monsters",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-      "summary": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarce.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-      "image": "https://source.unsplash.com/1600x900/?Environment%2C45%2C000-year-old%20bones%20reveal%20we%20may%20have%20had%20ancient%20human%20diets%20all%20wrong",
-      "wiki_url": "",
-      "category": "Environment"
-    },
-    {
-      "title": "Time itself may have a tiny flaw that no clock can escape",
-      "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CTime%20itself%20may%20have%20a%20tiny%20flaw%20that%20no%20clock%20can%20escape",
-      "wiki_url": "",
-      "category": "AI"
     },
     {
       "title": "Dearest Gentle Reader,",
