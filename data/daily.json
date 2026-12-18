@@ -1,6 +1,38 @@
 {
-  "date": "2026-12-17 06:25 UTC",
+  "date": "2026-12-18 05:47 UTC",
   "items": [
+    {
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "image": "https://source.unsplash.com/1600x900/?Entrepreneurship%2CAncient%20%E2%80%9Cpenis%20worms%E2%80%9D%20hold%20genetic%20secrets%20from%20the%20dawn%20of%20animal%20life",
+      "wiki_url": "",
+      "category": "Entrepreneurship"
+    },
+    {
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CAstronomers%20accidentally%20discover%20the%20most%20chemically%20pristine%20galaxy%20ever%20seen",
+      "wiki_url": "",
+      "category": "AI"
+    },
+    {
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CScientists%20discover%20a%20strange%20Arctic%20microbe%20that%20eats%20like%20an%20animal%20and%20captures%20carbon%20like%20a%20plant",
+      "wiki_url": "",
+      "category": "Biology"
+    },
+    {
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CGoodbye%20plastic%3F%20Scientists%20grow%20a%20supermaterial%20that%20rivals%20metal%20in%20strength",
+      "wiki_url": "",
+      "category": "AI"
+    },
     {
       "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
       "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
@@ -8,38 +40,6 @@
       "image": "https://source.unsplash.com/1600x900/?Entrepreneurship%2C146%2C000-year-old%20discovery%20reveals%20the%20hidden%20genius%20of%20ancient%20humans",
       "wiki_url": "",
       "category": "Entrepreneurship"
-    },
-    {
-      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
-      "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
-      "image": "https://source.unsplash.com/1600x900/?Science%2CHenry%20VIII%E2%80%99s%20trusted%20enforcer%20may%20have%20secretly%20saved%20a%20book%20he%20was%20meant%20to%20destroy",
-      "wiki_url": "",
-      "category": "Science"
-    },
-    {
-      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-      "image": "https://source.unsplash.com/1600x900/?Science%2CA%20scorpion%20the%20size%20of%20a%20coffee%20table%20roamed%20Earth%20before%20trees%20existed",
-      "wiki_url": "",
-      "category": "Science"
-    },
-    {
-      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CChemistry%20textbooks%20may%20need%20rewriting%20after%20scientists%20challenge%20a%20century-old%20concept",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CSimple%20amino%20acid%20supplement%20dramatically%20reduces%20Alzheimer%E2%80%99s%20damage%20in%20mice",
-      "wiki_url": "",
-      "category": "AI"
     },
     {
       "title": "Dearest Gentle Reader,",
