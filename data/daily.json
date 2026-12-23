@@ -1,6 +1,30 @@
 {
-  "date": "2026-12-22 06:57 UTC",
+  "date": "2026-12-23 06:25 UTC",
   "items": [
+    {
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "image": "https://source.unsplash.com/1600x900/?Space%2CMoon%20rocks%20sealed%20since%201972%20reveal%20a%20chemical%20signature%20unlike%20anything%20on%20Earth",
+      "wiki_url": "",
+      "category": "Space"
+    },
+    {
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CBoosting%20one%20protein%20helps%20the%20brain%20clear%20its%20own%20Alzheimer%E2%80%99s%20plaques",
+      "wiki_url": "",
+      "category": "AI"
+    },
+    {
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CStanford%20scientists%20discover%20a%20surprising%20seafood%20that%20may%20reverse%20signs%20of%20aging",
+      "wiki_url": "",
+      "category": "AI"
+    },
     {
       "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
       "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
@@ -16,30 +40,6 @@
       "image": "https://source.unsplash.com/1600x900/?AI%2COne%20of%20the%20biggest%20ozone%20holes%20in%20nearly%2050%20years%20has%20formed%20over%20Antarctica",
       "wiki_url": "",
       "category": "AI"
-    },
-    {
-      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-      "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CJames%20Webb%E2%80%99s%20mysterious%20Little%20Red%20Dots%20may%20not%20be%20what%20we%20thought",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-      "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CA%20secret%20Cold%20War%20project%20uncovered%20a%20416%2C000-year-old%20warning%20beneath%20Greenland%E2%80%99s%20ice",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-      "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-      "image": "https://source.unsplash.com/1600x900/?Biology%2CScientists%20discover%20a%20bizarre%20worm%20that%20deletes%2061%25%20of%20its%20own%20DNA",
-      "wiki_url": "",
-      "category": "Biology"
     },
     {
       "title": "Dearest Gentle Reader,",
