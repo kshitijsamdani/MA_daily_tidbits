@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23 06:25 UTC",
+  "date": "2026-12-24 06:35 UTC",
   "items": [
     {
       "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
@@ -8,6 +8,14 @@
       "image": "https://source.unsplash.com/1600x900/?Space%2CMoon%20rocks%20sealed%20since%201972%20reveal%20a%20chemical%20signature%20unlike%20anything%20on%20Earth",
       "wiki_url": "",
       "category": "Space"
+    },
+    {
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+      "image": "https://source.unsplash.com/1600x900/?Biology%2CA%20bizarre%20contagious%20cancer%20is%20spreading%20from%20fish%20to%20fish",
+      "wiki_url": "",
+      "category": "Biology"
     },
     {
       "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
@@ -30,14 +38,6 @@
       "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
       "image": "https://source.unsplash.com/1600x900/?AI%2CScientists%20found%20the%20missing%20nutrients%20bees%20need%2C%20boosting%20colonies%20up%20to%2015-fold",
-      "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-      "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2COne%20of%20the%20biggest%20ozone%20holes%20in%20nearly%2050%20years%20has%20formed%20over%20Antarctica",
       "wiki_url": "",
       "category": "AI"
     },
