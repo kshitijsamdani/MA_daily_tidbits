@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-24 06:35 UTC",
+  "date": "2026-12-25 06:49 UTC",
   "items": [
+    {
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CJust%205%20minutes%20with%20AI%20changed%20nearly%201%20in%203%20people%E2%80%99s%20minds",
+      "wiki_url": "",
+      "category": "AI"
+    },
     {
       "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
       "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
@@ -18,28 +26,20 @@
       "category": "Biology"
     },
     {
-      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CBoosting%20one%20protein%20helps%20the%20brain%20clear%20its%20own%20Alzheimer%E2%80%99s%20plaques",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "image": "https://source.unsplash.com/1600x900/?AI%2CScientists%20discover%20a%20surprisingly%20human%20trait%20in%20baboons",
       "wiki_url": "",
       "category": "AI"
     },
     {
-      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CStanford%20scientists%20discover%20a%20surprising%20seafood%20that%20may%20reverse%20signs%20of%20aging",
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "image": "https://source.unsplash.com/1600x900/?Science%2CUNESCO%20warns%20that%20a%20Mediterranean%20tsunami%20is%20inevitable",
       "wiki_url": "",
-      "category": "AI"
-    },
-    {
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-      "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CScientists%20found%20the%20missing%20nutrients%20bees%20need%2C%20boosting%20colonies%20up%20to%2015-fold",
-      "wiki_url": "",
-      "category": "AI"
+      "category": "Science"
     },
     {
       "title": "Dearest Gentle Reader,",
