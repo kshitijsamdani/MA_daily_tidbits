@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-29 07:35 UTC",
+  "date": "2026-12-30 07:02 UTC",
   "items": [
+    {
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "image": "https://source.unsplash.com/1600x900/?Science%2CThe%20zombie%20fungus%20that%20inspired%20%E2%80%9CThe%20Last%20of%20Us%E2%80%9D%20has%20a%20disturbing%20new%20secret",
+      "wiki_url": "",
+      "category": "Science"
+    },
     {
       "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
       "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
@@ -32,14 +40,6 @@
       "image": "https://source.unsplash.com/1600x900/?Science%2CStrange%20distortions%20in%20cosmic%20light%20could%20unmask%20dark%20matter",
       "wiki_url": "",
       "category": "Science"
-    },
-    {
-      "title": "Scientists discover a surprisingly human trait in baboons",
-      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-      "image": "https://source.unsplash.com/1600x900/?AI%2CScientists%20discover%20a%20surprisingly%20human%20trait%20in%20baboons",
-      "wiki_url": "",
-      "category": "AI"
     },
     {
       "title": "Dearest Gentle Reader,",
